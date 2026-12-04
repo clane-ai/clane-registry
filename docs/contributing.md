@@ -14,7 +14,7 @@
    node scripts/compat.mjs          # skills CLI discovery (+ agentskills, if installed)
    ```
 
-4. Open a pull request. A maintainer listed in `.github/CODEOWNERS` reviews it and CI
+4. Open a pull request. A maintainer reviews it and CI
    must pass.
 
 Rules CI enforces:
